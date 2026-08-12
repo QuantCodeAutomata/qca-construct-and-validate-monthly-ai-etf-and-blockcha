@@ -1,0 +1,27 @@
+{
+  "Port_A": {
+    "portfolio_mean": 1.00595931,
+    "weighted_mean": 1.00595931,
+    "abs_difference": 0.0,
+    "consistent": true
+  },
+  "Port_B": {
+    "portfolio_mean": 1.15953531,
+    "weighted_mean": 1.15953531,
+    "abs_difference": 0.0,
+    "consistent": true
+  },
+  "Port_C": {
+    "portfolio_mean": 1.02371579,
+    "weighted_mean": 1.02371579,
+    "abs_difference": 0.0,
+    "consistent": true
+  },
+  "Port_D": {
+    "portfolio_mean": 1.01673246,
+    "weighted_mean": 1.01673246,
+    "abs_difference": 0.0,
+    "consistent": true
+  },
+  "all_consistent": true
+}

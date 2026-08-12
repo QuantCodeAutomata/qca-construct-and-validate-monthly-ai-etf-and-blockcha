@@ -1,0 +1,15 @@
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+requests
+pandas-datareader
+quantstats
+pytest
+massive
+pypfopt
+skfolio
+arch
+yfinance

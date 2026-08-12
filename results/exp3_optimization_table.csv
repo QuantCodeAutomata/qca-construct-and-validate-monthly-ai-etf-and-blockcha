@@ -1,0 +1,7 @@
+Portfolio,w_AI,w_RUSSELL3000,Mean Return (%),Volatility (%),Sharpe,w_BC
+AI+Russell Max Sharpe,0.0,1.0,1.0028,5.0938,0.1635,0.0
+BC+Russell Max Sharpe,0.0,0.9755,1.0183,5.1851,0.1636,0.0245
+AI+BC Max Sharpe,0.3592,0.0,1.4553,10.0836,0.1275,0.6408
+GMV,0.0,1.0,1.0028,5.0938,0.1969,0.0
+Tangency,0.0,0.9755,1.0183,5.1851,0.1636,0.0245
+Risk Parity,0.2895,0.4935,1.1778,6.9443,0.1696,0.217

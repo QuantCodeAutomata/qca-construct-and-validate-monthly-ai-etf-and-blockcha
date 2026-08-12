@@ -1,0 +1,64 @@
+{
+  "AI+Russell Max Sharpe": {
+    "weights": {
+      "AI": 0.0,
+      "RUSSELL3000": 1.0
+    },
+    "mean_return": 1.002765810610468,
+    "volatility": 5.09380141807732,
+    "sharpe": 0.1634861162147148
+  },
+  "BC+Russell Max Sharpe": {
+    "weights": {
+      "BC": 0.0245,
+      "RUSSELL3000": 0.9755
+    },
+    "mean_return": 1.0182852004656384,
+    "volatility": 5.1851160088117565,
+    "sharpe": 0.16360004270377648
+  },
+  "AI+BC Max Sharpe": {
+    "weights": {
+      "AI": 0.35921,
+      "BC": 0.64079
+    },
+    "mean_return": 1.4553270479391007,
+    "volatility": 10.083609787777318,
+    "sharpe": 0.12746695627761087
+  },
+  "GMV": {
+    "weights": {
+      "AI": 0.0,
+      "BC": 0.0,
+      "RUSSELL3000": 1.0
+    },
+    "mean_return": 1.002765810610468,
+    "volatility": 5.09380141807732,
+    "sharpe": 0.19686001245587753
+  },
+  "Tangency": {
+    "weights": {
+      "AI": 0.0,
+      "BC": 0.0245,
+      "RUSSELL3000": 0.9755
+    },
+    "mean_return": 1.0182852004656384,
+    "volatility": 5.1851160088117565,
+    "sharpe": 0.16360004270377648
+  },
+  "Risk Parity": {
+    "weights": {
+      "AI": 0.289460254000195,
+      "BC": 0.21699140059229274,
+      "RUSSELL3000": 0.4935483454075122
+    },
+    "mean_return": 1.1778146480485867,
+    "volatility": 6.944341425428482,
+    "sharpe": 0.16960782540669977
+  },
+  "_meta": {
+    "source": "yfinance",
+    "rf_mean_pct": 0.17,
+    "n_obs": 86
+  }
+}

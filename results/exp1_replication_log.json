@@ -1,0 +1,42 @@
+{
+  "AI": {
+    "mean": {
+      "computed": 0.9766,
+      "target": 4.23,
+      "discrepancy": -3.2534,
+      "pct_error": 76.91
+    },
+    "std": {
+      "computed": 6.1279,
+      "target": 27.39,
+      "discrepancy": -21.2621,
+      "pct_error": 77.63
+    },
+    "ratio": {
+      "computed": 0.1594,
+      "target": 0.15,
+      "discrepancy": 0.0094,
+      "pct_error": 6.24
+    }
+  },
+  "BC": {
+    "mean": {
+      "computed": 1.3163,
+      "target": 5.39,
+      "discrepancy": -4.0737,
+      "pct_error": 75.58
+    },
+    "std": {
+      "computed": 12.288,
+      "target": 36.55,
+      "discrepancy": -24.262,
+      "pct_error": 66.38
+    },
+    "ratio": {
+      "computed": 0.1071,
+      "target": 0.15,
+      "discrepancy": -0.0429,
+      "pct_error": 28.59
+    }
+  }
+}

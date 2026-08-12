@@ -1,0 +1,27 @@
+{
+  "conditioning_variables": [
+    "TR3M",
+    "SLOPE",
+    "QS",
+    "DIV"
+  ],
+  "n_conditioning_obs": 72,
+  "estimation_start": "2018-02-28",
+  "estimation_end": "2023-12-31",
+  "demeaned_means": {
+    "TR3M": -0.0,
+    "SLOPE": 0.0,
+    "QS": -0.0,
+    "DIV": 0.0
+  },
+  "interaction_cols": [
+    "z_TR3M_x_MktRF",
+    "z_SLOPE_x_MktRF",
+    "z_QS_x_MktRF",
+    "z_DIV_x_MktRF"
+  ],
+  "ai_yf_success": true,
+  "bc_yf_success": true,
+  "ff_success": true,
+  "fred_success": true
+}
